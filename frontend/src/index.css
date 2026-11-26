@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-head: "Baloo 2", sans-serif;
+  --font-body: "Montserrat", "Baloo 2", sans-serif;
+  --color-sky: #d3e5f0;
+  --color-ink: #3a2326;
+  --color-leaf: #2f613c;
+  --color-grass: #8cbf68;
+  --color-sun: #f3b94c;
+  --color-rust: #b83b26;
+  --color-blush: #f5c6b8;
+  --color-cream: #fdf5e6;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(var(--color-sky), #eef4f7);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+h1, h2, h3 { font-family: var(--font-head); color: var(--color-leaf); line-height: 1.2; }
+:focus-visible { outline: 3px solid var(--color-sun); outline-offset: 2px; }
+
+@layer components {
+  .card { @apply rounded-2xl border-2 border-ink bg-cream p-4 sm:p-5; }
+  .btn, .btn-main, .btn-small { @apply cursor-pointer rounded-xl border-2 border-ink bg-sun px-4 py-2 font-semibold text-ink hover:brightness-95 disabled:cursor-not-allowed disabled:opacity-45; }
+  .btn-main { @apply bg-leaf text-cream; }
+  .btn-small { @apply px-3 py-1 text-sm; }
+  .field { @apply w-full rounded-lg border-2 border-ink/40 bg-white px-3 py-2; }
+  .lbl { @apply mb-1 block text-sm font-semibold; }
+  .tag { @apply inline-block rounded-full border-2 border-ink px-2.5 py-0.5 text-xs font-bold; }
+  .note { @apply rounded-xl border-2 border-ink/30 bg-blush/60 p-3 text-sm; }
+}

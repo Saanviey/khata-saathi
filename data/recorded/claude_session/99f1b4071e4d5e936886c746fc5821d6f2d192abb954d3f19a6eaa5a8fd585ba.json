@@ -1,0 +1,30 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r21_messy.png",
+ "blind": true,
+ "reading": {
+  "village": "मिसालगंज",
+  "khata_no": "53833",
+  "owners": [
+   {
+    "name": "नन्दलाल",
+    "father_name": "रघुनाथ",
+    "share": "1/2"
+   },
+   {
+    "name": "ओमप्रकाश",
+    "father_name": "रघुनाथ",
+    "share": "1/2"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "265",
+    "area_ha": "0.2985"
+   }
+  ],
+  "total_area_ha": "0.2985",
+  "remarks": "कृषि भूमि"
+ }
+}

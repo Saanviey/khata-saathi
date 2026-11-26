@@ -1,0 +1,8 @@
+# Stages after filing (pitch, page 6). Normal days are placeholders [TO VALIDATE] with a tehsil.
+stages:
+  - {id: lekhpal_report, name: "Lekhpal report", hindi: "लेखपाल रिपोर्ट", days: 15}
+  - {id: verification, name: "Verification", hindi: "सत्यापन", days: 10}
+  - {id: objection_period, name: "Objection period", hindi: "आपत्ति अवधि", days: 30}
+  - {id: order, name: "Order", hindi: "आदेश", days: 7}
+# SIMULATED demo: how long each stage really "takes". The lekhpal report runs 7 days late, once.
+demo_actual_days: [22, 9, 30, 6]

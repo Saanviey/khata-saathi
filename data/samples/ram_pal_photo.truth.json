@@ -1,0 +1,27 @@
+{
+  "village": "कल्पितपुर",
+  "khata_no": "00147",
+  "owners": [
+    {
+      "name": "रामपाल",
+      "father_name": "शिवपाल",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "112",
+      "area_ha": "0.3500"
+    },
+    {
+      "khasra_no": "113/2",
+      "area_ha": "0.2500"
+    },
+    {
+      "khasra_no": "208",
+      "area_ha": "0.2000"
+    }
+  ],
+  "total_area_ha": "0.8000",
+  "remarks": "सिंचित भूमि"
+}

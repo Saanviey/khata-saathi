@@ -1,0 +1,33 @@
+{
+ "reader": "Groq qwen/qwen3.8-27b, live",
+ "date": "2026-11-26",
+ "picture": "labelled/r06_clean.png",
+ "blind": true,
+ "reading": {
+  "village": "नमूनापुर",
+  "khata_no": "42284",
+  "owners": [
+   {
+    "name": "गीता देवी",
+    "father_name": "कैलाश",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "123",
+    "area_ha": "0.2786"
+   },
+   {
+    "khasra_no": "893/3",
+    "area_ha": "0.1111"
+   },
+   {
+    "khasra_no": "538",
+    "area_ha": "0.3701"
+   }
+  ],
+  "total_area_ha": "0.7598",
+  "remarks": "कृषि भूमि"
+ }
+}

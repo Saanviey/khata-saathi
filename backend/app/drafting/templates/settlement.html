@@ -1,0 +1,10 @@
+<div class="sample">SAMPLE / नमूना · draft family settlement · to be checked by a lawyer before registration [TO VALIDATE]</div>
+<h1>पारिवारिक समझौता (बँटवारा)<br><span style="font-size:11pt">Family settlement</span></h1>
+<p>ग्राम <b>{{ village }}</b>, खाता संख्या <b>{{ khata_no }}</b>, स्वर्गीय <b>{{ holder }}</b> की भूमि के विषय में।</p>
+<p>About the land of the late <b>{{ holder }}</b>, khata {{ khata_no }}, village {{ village }}. Chosen arrangement: {{ option }}.</p>
+<table><tr><th>किसे / Who</th><th>क्या / What</th></tr>
+{% for r in rows %}<tr><td>{{ r.who }}</td><td>{{ r.what }}</td></tr>{% endfor %}</table>
+<p>हम सभी उत्तराधिकारी अपनी स्वेच्छा से इस बँटवारे पर सहमत हैं। We, all the heirs, agree to this of our own free will.</p>
+<p class="small">Estimated costs [TO VALIDATE]: stamp duty ₹{{ stamp_duty }}, registration fee ₹{{ registration_fee }}.</p>
+<div class="sign"><span>दिनांक / Date: ________</span><span>सभी उत्तराधिकारियों के हस्ताक्षर / Signatures of all heirs</span></div>
+<p class="small">Draft {{ version }} · prepared {{ today }}</p>

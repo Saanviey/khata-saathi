@@ -1,0 +1,36 @@
+{
+  "village": "काल्पनिकनगर",
+  "khata_no": "02849",
+  "owners": [
+    {
+      "name": "विजय पाल",
+      "father_name": "बलराम",
+      "share": "1/2"
+    },
+    {
+      "name": "कैलाश",
+      "father_name": "बलराम",
+      "share": "1/2"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "747/6",
+      "area_ha": "0.1513"
+    },
+    {
+      "khasra_no": "965/3",
+      "area_ha": "0.2066"
+    },
+    {
+      "khasra_no": "261/1",
+      "area_ha": "0.5628"
+    },
+    {
+      "khasra_no": "987",
+      "area_ha": "0.9778"
+    }
+  ],
+  "total_area_ha": "1.8985",
+  "remarks": "बाग"
+}

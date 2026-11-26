@@ -1,0 +1,35 @@
+{
+  "village": "काल्पनिकनगर",
+  "khata_no": "70698",
+  "owners": [
+    {
+      "name": "बलराम",
+      "father_name": "कैलाश",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "958/8",
+      "area_ha": "0.3124"
+    },
+    {
+      "khasra_no": "709",
+      "area_ha": "0.0998"
+    },
+    {
+      "khasra_no": "856",
+      "area_ha": "0.1167"
+    },
+    {
+      "khasra_no": "578",
+      "area_ha": "0.6892"
+    },
+    {
+      "khasra_no": "136",
+      "area_ha": "0.0578"
+    }
+  ],
+  "total_area_ha": "1.2759",
+  "remarks": "कृषि भूमि"
+}

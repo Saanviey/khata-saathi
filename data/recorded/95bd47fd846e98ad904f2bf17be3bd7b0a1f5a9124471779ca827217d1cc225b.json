@@ -1,0 +1,25 @@
+{
+ "reader": "Groq qwen/qwen3.8-27b, live",
+ "date": "2026-11-26",
+ "picture": "labelled/r09_spelling.png",
+ "blind": true,
+ "reading": {
+  "village": "नमूनापुर",
+  "khata_no": "98671",
+  "owners": [
+   {
+    "name": "लखमन",
+    "father_name": "रघुनाथ",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "807/7",
+    "area_ha": "0.7274"
+   }
+  ],
+  "total_area_ha": "0.7274",
+  "remarks": "कृषि भूमि"
+ }
+}

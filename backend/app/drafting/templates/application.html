@@ -1,0 +1,23 @@
+<div class="sample">SAMPLE / नमूना · draft prepared by Khata Saathi · format to be checked against RC Form 9 [TO VALIDATE]</div>
+<h1>उत्तराधिकार (वरासत) दर्ज करने हेतु प्रार्थना पत्र<br><span style="font-size:11pt">Application to record succession, UP Revenue Code 2006, s.33</span></h1>
+<p>सेवा में, राजस्व निरीक्षक / तहसीलदार, तहसील ________</p>
+<table>
+  <tr><th>ग्राम / Village</th><td>{{ village }}</td><th>खाता संख्या / Khata</th><td>{{ khata_no }}</td></tr>
+  <tr><th>मृतक खातेदार / Deceased</th><td>{{ holder }}</td><th>पिता / Father</th><td>{{ holder_father }}</td></tr>
+  <tr><th>मृत्यु तिथि / Date of death</th><td>{{ died_on }}</td><th>मृतक का अंश / Share held</th><td>{{ holder_share }}</td></tr>
+</table>
+<p><b>गाटा / Plots</b></p>
+<table>
+  <tr><th>खसरा संख्या / Khasra</th><th>क्षेत्रफल (हे०) / Area</th></tr>
+  {% for p in plots %}<tr><td>{{ p.khasra_no }}</td><td>{{ p.area_ha }}</td></tr>{% endfor %}
+</table>
+<p><b>आधार / Basis:</b> {{ basis }}</p>
+<p><b>उत्तराधिकारी / Heirs</b> ({{ rule }})</p>
+<table>
+  <tr><th>नाम / Name</th><th>संबंध / Relation</th><th>अंश / Share</th></tr>
+  {% for h in heirs %}<tr><td>{{ h.name }}</td><td>{{ h.relation }}</td><td>{{ h.share }}</td></tr>{% endfor %}
+</table>
+<p class="small">अंश डिफ़ॉल्ट नियम के अनुसार हैं, निर्णय नहीं। Shares are the default under the rule, not a ruling.</p>
+<p><b>संलग्नक / Attached:</b> {{ attached | join(", ") }}</p>
+<div class="sign"><span>दिनांक / Date: ________</span><span>प्रार्थी के हस्ताक्षर / Applicant: ________________</span></div>
+<p class="small">Draft {{ version }} · prepared {{ today }} · fingerprint {{ fingerprint[:16] }}</p>

@@ -1,0 +1,9 @@
+# Placeholders marked [TO VALIDATE] are guesses until checked with real data or a bank.
+multipliers:
+  irrigated: 1.15        # [TO VALIDATE]
+  road_access: 1.10      # [TO VALIDATE]
+road_access_max_m: 500   # [TO VALIDATE] a plot this close counts as "on a road"
+ltv: 0.6                 # [TO VALIDATE] share of the low value a bank might lend
+comparable_years: 3
+min_comparables: 3
+evidence_constant: 5     # w = n / (n + evidence_constant)

@@ -1,0 +1,31 @@
+{
+  "village": "नमूनापुर",
+  "khata_no": "96709",
+  "owners": [
+    {
+      "name": "ओम प्रकाश",
+      "father_name": "हरिराम",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "582",
+      "area_ha": "0.2458"
+    },
+    {
+      "khasra_no": "982/7",
+      "area_ha": "0.3905"
+    },
+    {
+      "khasra_no": "687/8",
+      "area_ha": "0.2004"
+    },
+    {
+      "khasra_no": "306",
+      "area_ha": "0.4204"
+    }
+  ],
+  "total_area_ha": "1.2571",
+  "remarks": "कृषि भूमि"
+}

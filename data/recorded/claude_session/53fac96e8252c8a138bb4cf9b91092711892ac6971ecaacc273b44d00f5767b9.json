@@ -1,0 +1,43 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r01_clean.png",
+ "blind": true,
+ "reading": {
+  "village": "कल्पितपुर",
+  "khata_no": "03536",
+  "owners": [
+   {
+    "name": "हरिराम",
+    "father_name": "गोपाल",
+    "share": "1/3"
+   },
+   {
+    "name": "लक्ष्मण",
+    "father_name": "गोपाल",
+    "share": "1/3"
+   },
+   {
+    "name": "विजयपाल",
+    "father_name": "गोपाल",
+    "share": "1/3"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "200",
+    "area_ha": "0.0692"
+   },
+   {
+    "khasra_no": "844",
+    "area_ha": "0.2853"
+   },
+   {
+    "khasra_no": "598",
+    "area_ha": "0.8105"
+   }
+  ],
+  "total_area_ha": "1.1650",
+  "remarks": "असिंचित भूमि"
+ }
+}

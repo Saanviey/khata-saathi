@@ -1,0 +1,19 @@
+{
+  "village": "नमूनापुर",
+  "khata_no": "98671",
+  "owners": [
+    {
+      "name": "लछमन",
+      "father_name": "रघुनाथ",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "807/7",
+      "area_ha": "0.7274"
+    }
+  ],
+  "total_area_ha": "0.7274",
+  "remarks": "कृषि भूमि"
+}

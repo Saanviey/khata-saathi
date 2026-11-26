@@ -1,0 +1,46 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r03_clean.png",
+ "blind": true,
+ "reading": {
+  "village": "काल्पनिकनगर",
+  "khata_no": "29031",
+  "owners": [
+   {
+    "name": "केदारनाथ",
+    "father_name": "ओमप्रकाश",
+    "share": "1/2"
+   },
+   {
+    "name": "धर्मपाल",
+    "father_name": "ओमप्रकाश",
+    "share": "1/2"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "181",
+    "area_ha": "0.8173"
+   },
+   {
+    "khasra_no": "295",
+    "area_ha": "0.1963"
+   },
+   {
+    "khasra_no": "755/7",
+    "area_ha": "0.7941"
+   },
+   {
+    "khasra_no": "494/4",
+    "area_ha": "0.2014"
+   },
+   {
+    "khasra_no": "646",
+    "area_ha": "0.9212"
+   }
+  ],
+  "total_area_ha": "2.9303",
+  "remarks": "असिंचित भूमि"
+ }
+}

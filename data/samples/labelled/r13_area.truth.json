@@ -1,0 +1,35 @@
+{
+  "village": "मिसालगंज",
+  "khata_no": "74152",
+  "owners": [
+    {
+      "name": "ओमप्रकाश",
+      "father_name": "मोहनलाल",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "492",
+      "area_ha": "0.7619"
+    },
+    {
+      "khasra_no": "34/5",
+      "area_ha": "0.4717"
+    },
+    {
+      "khasra_no": "254/8",
+      "area_ha": "0.1166"
+    },
+    {
+      "khasra_no": "334",
+      "area_ha": "0.8457"
+    },
+    {
+      "khasra_no": "360",
+      "area_ha": "0.3185"
+    }
+  ],
+  "total_area_ha": "2.4446",
+  "remarks": "कृषि भूमि"
+}

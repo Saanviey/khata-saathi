@@ -1,0 +1,19 @@
+{
+  "village": "कल्पितपुर",
+  "khata_no": "11010",
+  "owners": [
+    {
+      "name": "ओमप्रकाश",
+      "father_name": "सुखदेव",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "858",
+      "area_ha": "0.6781"
+    }
+  ],
+  "total_area_ha": "0.6781",
+  "remarks": "सिंचित भूमि"
+}

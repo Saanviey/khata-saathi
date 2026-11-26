@@ -1,0 +1,17 @@
+<div class="sample">SAMPLE / नमूना · bank file prepared by Khata Saathi · made-up family and sales</div>
+<h1>Land file for the lender<br><span style="font-size:11pt">ऋणदाता के लिए भूमि फ़ाइल</span></h1>
+<p class="small"><b>{{ disclaimer }}</b></p>
+<p><b>{{ title }}</b> · case {{ case_id }} · mutation {{ application_no }}</p>
+<table><tr><th>Village</th><td>{{ village }}</td><th>Khata</th><td>{{ khata_no }}</td></tr></table>
+<p><b>Owners now (after mutation)</b>, earlier holder: {{ holder }}</p>
+<table><tr><th>Name</th><th>Share</th><th>Note</th></tr>{% for o in owners %}<tr><td>{{ o.name }}</td><td>{{ o.share }}</td><td>{{ o.flag }}</td></tr>{% endfor %}</table>
+<table><tr><th>Plot</th><th>Area (ha)</th></tr>{% for p in plots %}<tr><td>{{ p.khasra_no }}</td><td>{{ p.area_ha }}</td></tr>{% endfor %}<tr><th>Total</th><th>{{ total }}</th></tr></table>
+{% if valuation %}<p><b>Value</b>: {% if valuation.low == valuation.high %}{{ valuation.low | rupees }} (circle-rate value only: too few nearby sales) · confidence <b>{{ valuation.label }}</b>{% else %}{{ valuation.low | rupees }} – {{ valuation.high | rupees }} · confidence <b>{{ valuation.label }}</b> ({{ valuation.points }}/10){% endif %}</p>
+<ul class="small">{% for r in valuation.reasons %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
+<p><b>Bank's list</b> [TO VALIDATE]</p>
+<table>{% for c in checklist %}<tr><td>{{ "✓" if c.ok else "✗" }}</td><td>{{ c.item }}</td></tr>{% endfor %}</table>
+<p><b>Papers</b> (fingerprints, so any later change shows)</p>
+<table class="small">{% for p in papers %}<tr><td>{{ p.what }}</td><td>{{ p.sha }}</td></tr>{% endfor %}</table>
+<p><b>Timeline</b> ({{ operator_actions }} operator steps)</p>
+<table class="small">{% for e in timeline %}<tr><td>{{ e.at }}</td><td>{{ e.what }}</td><td>{{ e.who }}</td></tr>{% endfor %}</table>
+<p class="small">{{ disclaimer }} · Prepared {{ today }} · {{ version }}</p>

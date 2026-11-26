@@ -1,0 +1,33 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r08_clean.png",
+ "blind": true,
+ "reading": {
+  "village": "नमूनापुर",
+  "khata_no": "62636",
+  "owners": [
+   {
+    "name": "कैलाश",
+    "father_name": "हरिराम",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "429/9",
+    "area_ha": "0.3095"
+   },
+   {
+    "khasra_no": "206",
+    "area_ha": "0.9126"
+   },
+   {
+    "khasra_no": "593",
+    "area_ha": "0.6904"
+   }
+  ],
+  "total_area_ha": "1.9125",
+  "remarks": "सिंचित भूमि"
+ }
+}

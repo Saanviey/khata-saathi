@@ -1,0 +1,53 @@
+{
+  "title": "Only a married daughter",
+  "story": "Not in the pitch: tests a later group. Land as in the pitch's page 7 example.",
+  "record": {
+    "village": "मिसालगंज",
+    "khata_no": "00509",
+    "owners": [
+      {
+        "name": "भोलानाथ",
+        "father_name": "रघुनाथ",
+        "share": "1/1"
+      }
+    ],
+    "plots": [
+      {
+        "khasra_no": "620",
+        "area_ha": "0.8000"
+      }
+    ],
+    "total_area_ha": "0.8000",
+    "remarks": "सिंचित भूमि"
+  },
+  "holder": {
+    "name_hi": "भोलानाथ",
+    "gender": "male",
+    "died_on": "2021-08-02"
+  },
+  "people": [
+    {
+      "key": "rekha",
+      "name_hi": "रेखा",
+      "name_en": "Rekha",
+      "relation": "daughter",
+      "married": true
+    }
+  ],
+  "triage": {
+    "will": false,
+    "second_marriage_or_adoption": false,
+    "informal_sale": false,
+    "objection": false,
+    "informal_split": false,
+    "fraud_or_possession": false
+  },
+  "land": {
+    "irrigated": true,
+    "road_distance_m": 200,
+    "market_km": 4.0,
+    "use": "crops",
+    "local_prices_per_ha": []
+  },
+  "as_of": "2026-11-25"
+}

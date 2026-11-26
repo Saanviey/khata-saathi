@@ -1,0 +1,28 @@
+{
+  "village": "नमूनापुर",
+  "khata_no": "89660",
+  "owners": [
+    {
+      "name": "सुखदेव",
+      "father_name": "नन्दलाल",
+      "share": "1/2"
+    },
+    {
+      "name": "शिवकुमार",
+      "father_name": "नन्दलाल",
+      "share": "1/2"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "355",
+      "area_ha": "0.1944"
+    },
+    {
+      "khasra_no": "962",
+      "area_ha": "0.4207"
+    }
+  ],
+  "total_area_ha": "0.6151",
+  "remarks": "बाग"
+}

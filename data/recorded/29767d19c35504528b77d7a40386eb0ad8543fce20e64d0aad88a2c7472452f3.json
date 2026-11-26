@@ -1,0 +1,25 @@
+{
+ "reader": "Groq qwen/qwen3.8-27b, live",
+ "date": "2026-11-26",
+ "picture": "labelled/r20_blurry.png",
+ "blind": true,
+ "reading": {
+  "village": "कल्पेत्पुर",
+  "khata_no": "11010",
+  "owners": [
+   {
+    "name": "ओमप्रकाश",
+    "father_name": "सुखदेव",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "858",
+    "area_ha": "0.6781"
+   }
+  ],
+  "total_area_ha": "0.6781",
+  "remarks": "सिंचित भूमि"
+ }
+}

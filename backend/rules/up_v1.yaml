@@ -1,0 +1,36 @@
+# Default order of succession to a MALE landholder, UP Revenue Code 2006, s.108.
+# ILLUSTRATIVE: not yet checked by a lawyer.
+# Clause letters follow secondary sources for the text after Act 4 of 2016. The 2015 text on
+# igrsup.gov.in puts "married daughter" in clause (d). Check the current official text.
+version: up_v1
+state: Uttar Pradesh
+law: "UP Revenue Code, 2006"
+lawyer_checked: false
+status: current_default        # current_default | proposed
+disclaimer: "Default position, not a ruling. Rule under amendment and court challenge."
+
+# Walked in order. The first group with a living, eligible person takes everything, in equal shares.
+groups:
+  - id: up_108_2_a
+    section: "s.108(2)(a)"
+    citation: "Widow, unmarried daughter and the male lineal descendants in the male line, per stirpes"
+    kinds: [widow, son, unmarried_daughter]
+  - id: up_108_2_b
+    section: "s.108(2)(b)"
+    citation: "Mother and father"
+    kinds: [mother, father]
+  - id: up_108_2_c
+    section: "s.108(2)(c)"
+    citation: "Married daughter"
+    kinds: [married_daughter]
+  - id: up_108_2_d
+    section: "s.108(2)(d)"
+    citation: "Brother and unmarried sister, children of the same father as the deceased"
+    kinds: [brother, unmarried_sister]
+
+principles:
+  equal: {section: "s.108(1)(i)", text: "Heirs in one clause take together in equal shares"}
+  order: {section: "s.108(1)(ii)", text: "An earlier clause excludes every later clause"}
+  widows: {section: "s.108(1)(iii)", text: "Several widows together take one share"}
+  remarried: {section: "s.108(1)(iv)", text: "A widow or widowed mother inherits only if she has not remarried"}
+  woman_heir: {section: "s.109", text: "A woman's inherited interest may pass to another heir on death, marriage or remarriage"}

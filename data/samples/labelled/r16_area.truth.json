@@ -1,0 +1,19 @@
+{
+  "village": "नमूनापुर",
+  "khata_no": "43053",
+  "owners": [
+    {
+      "name": "गीता देवी",
+      "father_name": "गोपाल",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "611/3",
+      "area_ha": "0.7542"
+    }
+  ],
+  "total_area_ha": "0.8346",
+  "remarks": "कृषि भूमि"
+}

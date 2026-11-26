@@ -1,0 +1,8 @@
+# Placeholders [TO VALIDATE] with a UP sub-registrar before the demo.
+stamp_duty_note: "Stamp duty on a family settlement among heirs (UP): to be checked; reported as a fixed small amount since 2022"
+stamp_duty_rupees: 5000      # [TO VALIDATE]
+registration_fee_rupees: 1000  # [TO VALIDATE]
+legal_aid:
+  - "District Legal Services Authority (DLSA), at the district court: free legal help if eligible"
+  - "NALSA legal aid helpline: 15100"
+  - "Lok Adalat: free mediation, through the DLSA"

@@ -1,0 +1,41 @@
+{
+  "village": "मिसालगंज",
+  "khata_no": "65864",
+  "owners": [
+    {
+      "name": "चन्दर पाल",
+      "father_name": "गोपाल",
+      "share": "1/3"
+    },
+    {
+      "name": "बृजमोहन",
+      "father_name": "गोपाल",
+      "share": "1/3"
+    },
+    {
+      "name": "सोहनलाल",
+      "father_name": "गोपाल",
+      "share": "1/3"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "703",
+      "area_ha": "0.1742"
+    },
+    {
+      "khasra_no": "52",
+      "area_ha": "0.7829"
+    },
+    {
+      "khasra_no": "216/5",
+      "area_ha": "0.4697"
+    },
+    {
+      "khasra_no": "220",
+      "area_ha": "0.7413"
+    }
+  ],
+  "total_area_ha": "2.1681",
+  "remarks": "सिंचित भूमि"
+}

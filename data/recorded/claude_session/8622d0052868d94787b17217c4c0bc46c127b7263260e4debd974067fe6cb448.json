@@ -1,0 +1,25 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r22_messy.png",
+ "blind": true,
+ "reading": {
+  "village": "मिसालगंज",
+  "khata_no": "34994",
+  "owners": [
+   {
+    "name": "रामदुलारी",
+    "father_name": "मोहनलाल",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "728/6",
+    "area_ha": "0.5982"
+   }
+  ],
+  "total_area_ha": "0.5982",
+  "remarks": "सिंचित भूमि"
+ }
+}

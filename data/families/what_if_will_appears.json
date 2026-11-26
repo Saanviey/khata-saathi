@@ -1,0 +1,90 @@
+{
+  "title": "What if: a will appears",
+  "story": "Ram Pal died in 2019 without a will. Mahesh was refused a loan in 2026.",
+  "record": {
+    "village": "कल्पितपुर",
+    "khata_no": "00147",
+    "owners": [
+      {
+        "name": "रामपाल",
+        "father_name": "शिवपाल",
+        "share": "1/1"
+      }
+    ],
+    "plots": [
+      {
+        "khasra_no": "112",
+        "area_ha": "0.3500"
+      },
+      {
+        "khasra_no": "113/2",
+        "area_ha": "0.2500"
+      },
+      {
+        "khasra_no": "208",
+        "area_ha": "0.2000"
+      }
+    ],
+    "total_area_ha": "0.8000",
+    "remarks": "सिंचित भूमि"
+  },
+  "holder": {
+    "name_hi": "रामपाल",
+    "gender": "male",
+    "died_on": "2019-03-14"
+  },
+  "people": [
+    {
+      "key": "shanti",
+      "name_hi": "शान्ति देवी",
+      "name_en": "Shanti Devi",
+      "relation": "wife"
+    },
+    {
+      "key": "mahesh",
+      "name_hi": "महेश",
+      "name_en": "Mahesh",
+      "relation": "son"
+    },
+    {
+      "key": "suresh",
+      "name_hi": "सुरेश",
+      "name_en": "Suresh",
+      "relation": "son",
+      "lives_in": "Surat"
+    },
+    {
+      "key": "pooja",
+      "name_hi": "पूजा",
+      "name_en": "Pooja",
+      "relation": "daughter",
+      "married": false
+    },
+    {
+      "key": "sunita",
+      "name_hi": "सुनीता",
+      "name_en": "Sunita",
+      "relation": "daughter",
+      "married": true
+    }
+  ],
+  "triage": {
+    "will": true,
+    "second_marriage_or_adoption": false,
+    "informal_sale": false,
+    "objection": false,
+    "informal_split": false,
+    "fraud_or_possession": false
+  },
+  "land": {
+    "irrigated": true,
+    "road_distance_m": 200,
+    "market_km": 4.0,
+    "use": "crops",
+    "local_prices_per_ha": [
+      1100000,
+      1300000
+    ]
+  },
+  "as_of": "2026-11-25"
+}

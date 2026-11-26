@@ -1,0 +1,42 @@
+{
+ "reader": "Groq qwen/qwen3.8-27b, live",
+ "date": "2026-11-26",
+ "picture": "labelled/r15_area.png",
+ "blind": true,
+ "reading": {
+  "village": "कल्पियतपुर",
+  "khata_no": "32214",
+  "owners": [
+   {
+    "name": "हरिराम",
+    "father_name": "लक्ष्मण",
+    "share": "1/2"
+   },
+   {
+    "name": "केदारनाथ",
+    "father_name": "लक्ष्मण",
+    "share": "1/2"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "502/9",
+    "area_ha": "0.0911"
+   },
+   {
+    "khasra_no": "252/4",
+    "area_ha": "0.9506"
+   },
+   {
+    "khasra_no": "478",
+    "area_ha": "0.4902"
+   },
+   {
+    "khasra_no": "415/2",
+    "area_ha": "0.8906"
+   }
+  ],
+  "total_area_ha": "2.3621",
+  "remarks": "बाग"
+ }
+}

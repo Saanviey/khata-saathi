@@ -1,0 +1,29 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r05_clean.png",
+ "blind": true,
+ "reading": {
+  "village": "उदाहरणपुर",
+  "khata_no": "00990",
+  "owners": [
+   {
+    "name": "ओमप्रकाश",
+    "father_name": "मोहनलाल",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "958",
+    "area_ha": "0.4302"
+   },
+   {
+    "khasra_no": "177",
+    "area_ha": "0.7219"
+   }
+  ],
+  "total_area_ha": "1.1521",
+  "remarks": "बाग"
+ }
+}

@@ -1,0 +1,8 @@
+# What a branch asks for before lending against land. A made-up list until a real branch is asked [TO VALIDATE].
+items:
+  - {id: new_record, text: "Updated khatauni in the heirs' names"}
+  - {id: consents, text: "Every co-owner agreed to the filed application"}
+  - {id: ids, text: "ID of every co-owner"}
+  - {id: valuation, text: "A value range with a confidence score"}
+  - {id: no_disputes, text: "No open dispute or objection"}
+ltv_note: "The bank's own valuer and lawyer decide."

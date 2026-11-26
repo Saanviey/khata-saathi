@@ -1,0 +1,16 @@
+<div class="sample">SAMPLE / नमूना · {{ "organised file for a lawyer" if lawyer else "neutral summary of facts for mediation" }} · Khata Saathi</div>
+<h1>{{ "मामले की फ़ाइल · Case file" if lawyer else "तथ्यों का निष्पक्ष सारांश · Neutral summary of facts" }}</h1>
+<p class="small">This lists facts as recorded. It gives no opinion on who is right. Nothing has been filed.</p>
+<p><b>{{ title }}</b> · case {{ case_id }}{% if holder %} · landholder {{ holder }}{% if died_on %}, died {{ died_on }}{% endif %}{% endif %}</p>
+{% if record %}<table><tr><th>Village</th><td>{{ record.village }}</td><th>Khata</th><td>{{ record.khata_no }}</td></tr></table>
+<table><tr><th>Plot</th><th>Area (ha)</th></tr>{% for p in record.plots %}<tr><td>{{ p.khasra_no }}</td><td>{{ p.area_ha }}</td></tr>{% endfor %}</table>{% endif %}
+<p><b>Family</b></p>
+<table><tr><th>Name</th><th>Relation</th><th>Default share (not a ruling)</th></tr>
+{% for p in people %}<tr><td>{{ p.name }}</td><td>{{ p.relation }}{% if not p.alive %} (died){% endif %}</td><td>{{ p.share }}</td></tr>{% endfor %}</table>
+<p><b>Answers to the questions</b></p>
+<table>{% for a in answers %}<tr><td>{{ a.q }}</td><td>{{ "Yes" if a.yes else "No" }}</td></tr>{% endfor %}</table>
+{% if objections %}<p><b>Objections</b></p><table>{% for name, why in objections %}<tr><td>{{ name }}</td><td>{{ why }}</td></tr>{% endfor %}</table>{% endif %}
+<p><b>Timeline</b></p>
+<table>{% for e in events %}<tr><td>{{ e.at }}</td><td>{{ e.what }}</td><td>{{ e.who }}</td></tr>{% endfor %}</table>
+<p><b>Free help</b> [TO VALIDATE]</p><ul>{% for x in legal_aid %}<li>{{ x }}</li>{% endfor %}</ul>
+<p class="small">Prepared {{ today }} · {{ version }}</p>

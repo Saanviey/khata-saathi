@@ -1,0 +1,37 @@
+{
+ "reader": "Claude Opus 5.5, shown the picture in a Claude Code session (not the API)",
+ "date": "2026-11-25",
+ "picture": "labelled/r17_blurry.png",
+ "blind": true,
+ "reading": {
+  "village": "काल्पनिकनगर",
+  "khata_no": "30692",
+  "owners": [
+   {
+    "name": "शान्ति देवी",
+    "father_name": "रघुनाथ",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "133",
+    "area_ha": "0.0463"
+   },
+   {
+    "khasra_no": "629/6",
+    "area_ha": "0.9317"
+   },
+   {
+    "khasra_no": "924",
+    "area_ha": "0.7846"
+   },
+   {
+    "khasra_no": "236/6",
+    "area_ha": "0.4549"
+   }
+  ],
+  "total_area_ha": "2.2175",
+  "remarks": "बाग"
+ }
+}

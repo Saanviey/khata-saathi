@@ -1,0 +1,27 @@
+{
+  "village": "काल्पनिकनगर",
+  "khata_no": "86009",
+  "owners": [
+    {
+      "name": "कैलाश",
+      "father_name": "सोहनलाल",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "757",
+      "area_ha": "0.7427"
+    },
+    {
+      "khasra_no": "476/5",
+      "area_ha": "0.1652"
+    },
+    {
+      "khasra_no": "670",
+      "area_ha": "0.8256"
+    }
+  ],
+  "total_area_ha": "1.7335",
+  "remarks": "कृषि भूमि"
+}

@@ -1,0 +1,35 @@
+{
+  "village": "कल्पितपुर",
+  "khata_no": "75198",
+  "owners": [
+    {
+      "name": "रामदुलारी",
+      "father_name": "जगदीश",
+      "share": "1/1"
+    }
+  ],
+  "plots": [
+    {
+      "khasra_no": "27",
+      "area_ha": "0.4768"
+    },
+    {
+      "khasra_no": "263",
+      "area_ha": "0.6069"
+    },
+    {
+      "khasra_no": "109",
+      "area_ha": "0.3348"
+    },
+    {
+      "khasra_no": "701",
+      "area_ha": "0.2480"
+    },
+    {
+      "khasra_no": "152",
+      "area_ha": "0.2820"
+    }
+  ],
+  "total_area_ha": "1.9485",
+  "remarks": "कृषि भूमि"
+}

@@ -1,0 +1,11 @@
+# DEMO operators only. Demo PINs: anita 2468, ravi 1357. Change before any public use.
+anita:
+  name: Anita
+  place: Common Service Centre, Kalpitpur
+  salt: f8c3f80ca0404a0acb9d692b7c04c51a
+  pin_hash: 3182a9b8773cef78206752ae2c5e0054f9d340575ce9e1fbdb2a231f7ad790ae752660bae03cc2a634af6f85777257e4ed484196f381d7d003f7928426954784
+ravi:
+  name: Ravi
+  place: Self-help group, Misalganj
+  salt: c356b2551666f60aa7b6728762e6548e
+  pin_hash: 5bc2c08fdf31e286d4092f47c62c71969a6e21faa4c1c98e798402728e860522372dcd713e2ab9bc3b9afdcc685bb4a727aa7f04f0a0519666e4c413966ed2cb

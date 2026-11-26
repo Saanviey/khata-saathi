@@ -1,0 +1,41 @@
+{
+ "reader": "Groq qwen/qwen3.8-27b, live",
+ "date": "2026-11-26",
+ "picture": "labelled/r02_clean.png",
+ "blind": true,
+ "reading": {
+  "village": "मिसालगंज",
+  "khata_no": "78817",
+  "owners": [
+   {
+    "name": "कमला देवी",
+    "father_name": "नन्दलाल",
+    "share": "1/1"
+   }
+  ],
+  "plots": [
+   {
+    "khasra_no": "695",
+    "area_ha": "0.7600"
+   },
+   {
+    "khasra_no": "73",
+    "area_ha": "0.5812"
+   },
+   {
+    "khasra_no": "15/3",
+    "area_ha": "0.8766"
+   },
+   {
+    "khasra_no": "355",
+    "area_ha": "0.6763"
+   },
+   {
+    "khasra_no": "424/5",
+    "area_ha": "0.3048"
+   }
+  ],
+  "total_area_ha": "3.1989",
+  "remarks": "बाग"
+ }
+}
